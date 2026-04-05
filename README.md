@@ -2,6 +2,14 @@
 
 A modern, responsive finance dashboard built with React and Tailwind CSS. Track your income, expenses, and financial insights with an intuitive interface.
 
+## 🌐 Live Demo
+
+**[View Live Demo →](https://finance-dashboard-kappa-azure.vercel.app/)**
+
+**Repository:** [GitHub](https://github.com/MUSTAFA786ALI/finance-dashboard)
+
+---
+
 ## 🌟 Features
 
 ### Core Requirements ✅

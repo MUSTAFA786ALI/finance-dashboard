@@ -169,9 +169,8 @@ I'm excited about the opportunity and happy to discuss
 my technical approach or answer any questions.
 
 Best regards,
-[Your Name]
-[Your Email]
-[Your Phone]
+Syed Mustafa Ali
+mustafaalisyed683@gmail.com
 ```
 
 ---

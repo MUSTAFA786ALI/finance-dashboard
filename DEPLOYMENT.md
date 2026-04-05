@@ -69,12 +69,12 @@ git push -u origin main
 5. Vercel auto-detects React + Vite
 6. Click "Deploy"
 
-**That's it!** Your app is live at: `https://finance-dashboard-[random].vercel.app`
+**That's it!** Your app is live at: `https://finance-dashboard-kappa-azure.vercel.app/`
 
 ### Share Link
 ```
-Live Demo: https://your-vercel-url.com
-GitHub: https://github.com/your-username/finance-dashboard
+Live Demo: https://finance-dashboard-kappa-azure.vercel.app/
+GitHub: https://github.com/MUSTAFA786ALI/finance-dashboard
 ```
 
 ---
